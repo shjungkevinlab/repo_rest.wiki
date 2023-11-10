@@ -1,4 +1,4 @@
-### 이클립스
+### 이클립스 개발 환경 구성
 1. git 정보 copy
 2. eclipse 실행  
 3. Project Explorer 탭에서 우클릭후 컨텍스트 팝업에서 Import 메뉴 선택  
