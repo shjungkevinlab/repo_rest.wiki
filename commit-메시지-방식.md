@@ -1,4 +1,4 @@
-[# Issue Number] 제목
+[# Issue Number] 제목  
 feat : 추가 사항  
 fix : 수정 사항  
 <br><br>
