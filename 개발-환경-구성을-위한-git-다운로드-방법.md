@@ -1,4 +1,4 @@
-### 개발 설치 방법
+### 이클립스
 1. git 정보 copy
 2. eclipse 실행  
 3. Project Explorer 탭에서 우클릭후 컨텍스트 팝업에서 Import 메뉴 선택  
